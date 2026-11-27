@@ -1,0 +1,1639 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мемлекеттік цифрлық бақылау: қауіпсіздікті қамтамасыз ету мен жеке өмірге араласудың арасы қай тұста шектеледі?</title>
+  <meta name="description" content="Мемлекеттік цифрлық бақылау, қоғамдық қауіпсіздік және жеке өмірге қол сұғылмау құқығының заңды шектері туралы зерттеу порталы." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              DEFAULT: '#F5F0E6',
+              light: '#FAF7F2',
+              dark: '#ECE5D8',
+              border: '#D6CEBF',
+            },
+            forest: {
+              DEFAULT: '#173F32',
+              hover: '#1E4D3A',
+              light: '#2A634D',
+              muted: '#4A5D54',
+              ink: '#1A2E26',
+            },
+            sage: {
+              DEFAULT: '#5A7D6C',
+              soft: '#DCE5DF',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #F5F0E6;
+      color: #1A2E26;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #ECE5D8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #5A7D6C;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #173F32;
+    }
+
+    .term-trigger {
+      font-weight: 700;
+      color: #173F32;
+      border-bottom: 1.5px dashed #1E4D3A;
+      background-color: rgba(23, 63, 50, 0.06);
+      padding: 0 4px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+    .term-trigger:hover,
+    .term-trigger:focus {
+      background-color: #173F32;
+      color: #F5F0E6;
+      outline: none;
+    }
+    .term-badge {
+      font-size: 0.65rem;
+      opacity: 0.75;
+      font-weight: 600;
+    }
+
+    .tab-panel {
+      display: none;
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    .tab-panel.active {
+      display: block;
+      animation: panelFadeIn 0.25s ease forwards;
+    }
+    @keyframes panelFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .btn-interactive {
+      transition: transform 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .btn-interactive:hover {
+      transform: translateY(-1px);
+    }
+    .btn-interactive:active {
+      transform: translateY(0);
+    }
+
+    .card-academic {
+      background-color: #FAF7F2;
+      border: 1px solid #D6CEBF;
+      border-radius: 1rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-forest selection:text-cream">
+
+  <!-- TOP HEADER -->
+  <header class="bg-forest text-cream border-b border-forest-light sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-cream/10 border border-cream/20 flex items-center justify-center shrink-0 mt-0.5 sm:mt-0">
+            <svg class="w-5 h-5 text-cream" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 4.97-3.05 9.18-7 10.5-3.95-1.32-7-5.53-7-10.5V7l7-4z" />
+              <circle cx="12" cy="11" r="2.5" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-[11px] uppercase tracking-wider font-semibold bg-cream/15 text-cream px-2.5 py-0.5 rounded-full">
+              Зерттеу жұмысы
+            </span>
+            <h1 class="font-serif text-base sm:text-lg md:text-xl font-bold leading-snug text-cream mt-0.5">
+              Мемлекеттік цифрлық бақылау: қауіпсіздікті қамтамасыз ету мен жеке өмірге араласудың арасы қай тұста шектеледі?
+            </h1>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <div class="relative flex-1 sm:w-64">
+            <input
+              id="global-search-input"
+              type="search"
+              placeholder="Бөлімдерден іздеу..."
+              aria-label="Бөлімдерден іздеу"
+              class="w-full bg-cream/10 text-cream placeholder-cream/65 text-sm rounded-xl pl-9 pr-3 py-2 border border-cream/20 focus:outline-none focus:bg-cream/15 focus:border-cream transition"
+            />
+            <svg class="w-4 h-4 text-cream/70 absolute left-3 top-2.5 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" />
+              <path stroke-linecap="round" d="M20 20l-3.5-3.5" />
+            </svg>
+          </div>
+          <button
+            type="button"
+            onclick="openGlossaryModal()"
+            class="btn-interactive bg-cream text-forest hover:bg-cream-dark text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-xl shrink-0"
+          >
+            Терминдер
+          </button>
+        </div>
+      </div>
+
+      <!-- 13 TABS NAVIGATION BAR -->
+      <nav aria-label="Зерттеу бөлімдері" class="mt-3 pt-2.5 border-t border-cream/15">
+        <div id="tabs-nav" class="flex items-center gap-1.5 overflow-x-auto pb-1.5"></div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SEARCH RESULTS BANNER -->
+  <div id="search-results-bar" class="hidden bg-cream-dark border-b border-cream-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex items-center justify-between mb-2">
+        <h2 class="text-sm font-bold text-forest flex items-center gap-2">
+          <span>Іздеу нәтижелері:</span>
+          <span id="search-count" class="bg-forest text-cream text-xs px-2 py-0.5 rounded-full">0</span>
+        </h2>
+        <button type="button" onclick="clearSearch()" class="text-xs font-semibold text-forest hover:underline">Жабу ✕</button>
+      </div>
+      <div id="search-results-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <div class="mb-6 bg-cream-light border border-cream-border rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-forest-muted">
+      <div>
+        Ерекшеленген <button type="button" class="term-trigger text-xs" data-term="цифрлық бақылау">терминдерді <span class="term-badge">ⓘ</span></button> бассаңыз, анықтамасы шығады.
+      </div>
+      <div class="font-medium text-forest" id="current-section-indicator">1 / 13 бөлім</div>
+    </div>
+
+    <!-- БӨЛІМ 1: КІРІСПЕ -->
+    <section id="tab-1" class="tab-panel active">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">1-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Кіріспе</h2>
+          <p class="mt-3 text-base sm:text-lg font-medium text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            Зерттеу тақырыбы: «Мемлекеттік цифрлық бақылау: қауіпсіздікті қамтамасыз ету мен жеке өмірге араласудың арасы қай тұста шектеледі?»
+          </p>
+          <p class="text-xs text-forest-muted mt-2">
+            Әрбір блокты басып, толық мәтінін ашуға немесе жабуға болады.
+          </p>
+        </div>
+
+        <div class="space-y-3.5">
+          <div class="border border-cream-border rounded-xl bg-cream overflow-hidden">
+            <button type="button" onclick="toggleIntroItem(this)" aria-expanded="true" class="w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-cream-dark/60 transition">
+              <div class="flex items-center gap-3">
+                <span class="w-7 h-7 rounded-lg bg-forest text-cream text-xs font-bold flex items-center justify-center shrink-0">01</span>
+                <span class="font-bold text-forest text-base sm:text-lg">Тақырыптың өзектілігі</span>
+              </div>
+              <span class="intro-chevron text-forest font-bold text-lg transition-transform rotate-180">▾</span>
+            </button>
+            <div class="intro-body px-5 pb-4 pt-1 text-forest-ink leading-relaxed border-t border-cream-border/60 bg-cream-light">
+              Мемлекет қоғамдық қауіпсіздік үшін камералар, <button type="button" class="term-trigger" data-term="бетті тану">бет-әлпетті тану <span class="term-badge">ⓘ</span></button> және электрондық дерекқорларды пайдаланады. Бірақ бұл азаматтардың <button type="button" class="term-trigger" data-term="жеке өмір құқығы">жеке өміріне <span class="term-badge">ⓘ</span></button> әсер етуі мүмкін.
+            </div>
+          </div>
+
+          <div class="border border-cream-border rounded-xl bg-cream overflow-hidden">
+            <button type="button" onclick="toggleIntroItem(this)" aria-expanded="true" class="w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-cream-dark/60 transition">
+              <div class="flex items-center gap-3">
+                <span class="w-7 h-7 rounded-lg bg-forest text-cream text-xs font-bold flex items-center justify-center shrink-0">02</span>
+                <span class="font-bold text-forest text-base sm:text-lg">Зерттеу мәселесі</span>
+              </div>
+              <span class="intro-chevron text-forest font-bold text-lg transition-transform rotate-180">▾</span>
+            </button>
+            <div class="intro-body px-5 pb-4 pt-1 text-forest-ink leading-relaxed border-t border-cream-border/60 bg-cream-light">
+              Мемлекет қауіпсіздікті қамтамасыз ете отырып, адамның жеке өміріне қаншалықты араласа алады?
+            </div>
+          </div>
+
+          <div class="border border-cream-border rounded-xl bg-cream overflow-hidden">
+            <button type="button" onclick="toggleIntroItem(this)" aria-expanded="true" class="w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-cream-dark/60 transition">
+              <div class="flex items-center gap-3">
+                <span class="w-7 h-7 rounded-lg bg-forest text-cream text-xs font-bold flex items-center justify-center shrink-0">03</span>
+                <span class="font-bold text-forest text-base sm:text-lg">Зерттеудің мақсаты</span>
+              </div>
+              <span class="intro-chevron text-forest font-bold text-lg transition-transform rotate-180">▾</span>
+            </button>
+            <div class="intro-body px-5 pb-4 pt-1 text-forest-ink leading-relaxed border-t border-cream-border/60 bg-cream-light">
+              <button type="button" class="term-trigger" data-term="цифрлық бақылау">Цифрлық бақылаудың <span class="term-badge">ⓘ</span></button> заңды шектерін анықтау және қауіпсіздік пен жеке өмір арасындағы тепе-теңдікті түсіндіру.
+            </div>
+          </div>
+
+          <div class="border border-cream-border rounded-xl bg-cream overflow-hidden">
+            <button type="button" onclick="toggleIntroItem(this)" aria-expanded="true" class="w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-cream-dark/60 transition">
+              <div class="flex items-center gap-3">
+                <span class="w-7 h-7 rounded-lg bg-forest text-cream text-xs font-bold flex items-center justify-center shrink-0">04</span>
+                <span class="font-bold text-forest text-base sm:text-lg">Зерттеудің міндеттері</span>
+              </div>
+              <span class="intro-chevron text-forest font-bold text-lg transition-transform rotate-180">▾</span>
+            </button>
+            <div class="intro-body px-5 pb-4 pt-1 text-forest-ink leading-relaxed border-t border-cream-border/60 bg-cream-light">
+              Цифрлық бақылауды түсіну, оның түрлерін қарастыру, пайдасы мен қауіптерін анықтау, Қазақстан заңнамасын зерттеу және нақты жағдайларды талдау.
+            </div>
+          </div>
+
+          <div class="border border-cream-border rounded-xl bg-cream overflow-hidden">
+            <button type="button" onclick="toggleIntroItem(this)" aria-expanded="true" class="w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-cream-dark/60 transition">
+              <div class="flex items-center gap-3">
+                <span class="w-7 h-7 rounded-lg bg-forest text-cream text-xs font-bold flex items-center justify-center shrink-0">05</span>
+                <span class="font-bold text-forest text-base sm:text-lg">Негізгі зерттеу сұрағы</span>
+              </div>
+              <span class="intro-chevron text-forest font-bold text-lg transition-transform rotate-180">▾</span>
+            </button>
+            <div class="intro-body px-5 pb-4 pt-1 text-forest-ink leading-relaxed border-t border-cream-border/60 bg-cream-light">
+              Мемлекет қауіпсіздікті сақтай отырып, азаматтардың жеке өмірін қалай қорғай алады?
+            </div>
+          </div>
+
+          <div class="border border-cream-border rounded-xl bg-cream overflow-hidden">
+            <button type="button" onclick="toggleIntroItem(this)" aria-expanded="true" class="w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-cream-dark/60 transition">
+              <div class="flex items-center gap-3">
+                <span class="w-7 h-7 rounded-lg bg-forest text-cream text-xs font-bold flex items-center justify-center shrink-0">06</span>
+                <span class="font-bold text-forest text-base sm:text-lg">Зерттеу болжамы</span>
+              </div>
+              <span class="intro-chevron text-forest font-bold text-lg transition-transform rotate-180">▾</span>
+            </button>
+            <div class="intro-body px-5 pb-4 pt-1 text-forest-ink leading-relaxed border-t border-cream-border/60 bg-cream-light">
+              Егер цифрлық бақылау <button type="button" class="term-trigger" data-term="заңдылық">заңға сай <span class="term-badge">ⓘ</span></button> және <button type="button" class="term-trigger" data-term="мөлшерлестік">қажетті мөлшерде <span class="term-badge">ⓘ</span></button> қолданылса, қауіпсіздікті қамтамасыз етіп, азаматтардың құқықтарын қорғауға болады.
+            </div>
+          </div>
+
+          <div class="border border-cream-border rounded-xl bg-cream overflow-hidden">
+            <button type="button" onclick="toggleIntroItem(this)" aria-expanded="true" class="w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-cream-dark/60 transition">
+              <div class="flex items-center gap-3">
+                <span class="w-7 h-7 rounded-lg bg-forest text-cream text-xs font-bold flex items-center justify-center shrink-0">07</span>
+                <span class="font-bold text-forest text-base sm:text-lg">Негізгі идея</span>
+              </div>
+              <span class="intro-chevron text-forest font-bold text-lg transition-transform rotate-180">▾</span>
+            </button>
+            <div class="intro-body px-5 pb-4 pt-1 text-forest-ink leading-relaxed border-t border-cream-border/60 bg-cream-light">
+              Қауіпсіздік пен жеке өмір құқығы қатар қорғалуы керек. Бақылау тек <button type="button" class="term-trigger" data-term="нақты мақсат">заңды мақсатта <span class="term-badge">ⓘ</span></button> және қажетті көлемде жүргізілуі тиіс.
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (1-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. Қазақстан Республикасының Конституциясы, 21-бап: <a href="https://adilet.zan.kz/rus/docs/K2600000000" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/rus/docs/K2600000000</a></li>
+            <li>2. «Дербес деректер және оларды қорғау туралы» ҚР Заңы: <a href="https://adilet.zan.kz/rus/docs/Z1300000094" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/rus/docs/Z1300000094</a></li>
+            <li>3. Азаматтық және саяси құқықтар туралы халықаралық пакт, 17-бап: <a href="https://adilet.zan.kz/rus/docs/U030001227_" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/rus/docs/U030001227_</a></li>
+            <li>4. Адам құқықтарының жалпыға бірдей декларациясы, 12-бап: <a href="https://www.un.org/en/about-us/universal-declaration-of-human-rights" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://www.un.org/en/about-us/universal-declaration-of-human-rights</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 2: НЕГІЗГІ ҰҒЫМ -->
+    <section id="tab-2" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">2-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Негізгі ұғым</h2>
+        </div>
+
+        <div class="bg-cream p-5 sm:p-6 rounded-xl border border-cream-border mb-6">
+          <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest mb-3">Мемлекеттік цифрлық бақылау ұғымы</h3>
+          <div class="space-y-3 text-forest-ink leading-relaxed">
+            <p>
+              <button type="button" class="term-trigger" data-term="цифрлық бақылау">Мемлекеттік цифрлық бақылау <span class="term-badge">ⓘ</span></button> – мемлекеттің қоғамдық және ұлттық қауіпсіздікті қамтамасыз ету, құқық бұзушылықтардың алдын алу мақсатында цифрлық технологиялар арқылы адамдар туралы ақпаратты жинау, сақтау және талдау қызметі.
+            </p>
+            <p>
+              Қазіргі кезде мұндай бақылау бейнебақылау камералары, тұлғаны <button type="button" class="term-trigger" data-term="бетті тану">бет-әлпеті арқылы тану <span class="term-badge">ⓘ</span></button> жүйелері, <button type="button" class="term-trigger" data-term="геолокация">геолокация <span class="term-badge">ⓘ</span></button> және <button type="button" class="term-trigger" data-term="биометриялық деректер">биометриялық деректерді <span class="term-badge">ⓘ</span></button> пайдалану арқылы жүзеге асырылады.
+            </p>
+            <p>
+              Зерттеуші <strong>Дэвид Лайон</strong> бақылауды адамның жеке мәліметтеріне белгілі бір мақсатта жүйелі әрі тұрақты назар аудару тәжірибесі ретінде түсіндіреді. Цифрлық технологиялардың дамуы бұл үдерісті жылдамдатып, үлкен көлемдегі ақпаратты автоматты түрде өңдеуге мүмкіндік берді.
+            </p>
+          </div>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-4">Цифрлық бақылаудың негізгі ерекшеліктері</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest mb-1.5">1. Жүйелілік және үздіксіздік</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Цифрлық бақылау ақпаратты бір рет қана емес, белгілі бір уақыт аралығында тұрақты түрде жинауға мүмкіндік береді. Мысалы, қоғамдық орындардағы бейнебақылау камералары айналадағы жағдайды үздіксіз тіркейді.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest mb-1.5">2. Автоматтандыру және ақпаратты талдау</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Арнайы бағдарламалар мен <button type="button" class="term-trigger" data-term="жасанды интеллект">жасанды интеллект <span class="term-badge">ⓘ</span></button> үлкен көлемдегі ақпаратты жылдам өңдеп, адамдардың әрекеттеріндегі белгілі бір заңдылықтарды анықтай алады.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest mb-1.5">3. Кең ауқымдылық</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Әртүрлі ақпарат көздерінен алынған мәліметтерді біріктіріп пайдалануға болады. Мысалы, бейнебақылау, биометриялық ақпарат және геолокация деректері өзара байланыстырылуы мүмкін.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest mb-1.5">4. Жасырын бақылау мүмкіндігі</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Кейбір бақылау шаралары азаматқа алдын ала хабарланбай жүргізілуі мүмкін. Мұндай жағдайлар заңда белгіленген негіздер мен тәртіпке сәйкес жүзеге асырылуы тиіс.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (2-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. Surveillance — Internet Policy Review: <a href="https://policyreview.info/concepts/surveillance" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://policyreview.info/concepts/surveillance</a></li>
+            <li>2. Lyon, D. (2007). Surveillance Studies: An Overview.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 3: ПАЙДА БОЛУ ТАРИХЫ -->
+    <section id="tab-3" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">3-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Пайда болу тарихы</h2>
+          <p class="mt-3 text-forest-ink leading-relaxed">
+            Мемлекеттік бақылау цифрлық технологиялар пайда болғанға дейін де қолданылған. Бұрын адамдарды бақылау тікелей қадағалау және құжаттарды тіркеу арқылы жүзеге асырылса, уақыт өте келе техниканың дамуы бақылаудың жаңа тәсілдерін қалыптастырды.
+          </p>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-4">Мемлекеттік бақылаудың даму кезеңдері</h3>
+        <div class="space-y-4 mb-6">
+          <div class="bg-cream p-5 rounded-xl border border-cream-border">
+            <h4 class="font-bold text-forest text-base sm:text-lg">1. Тікелей бақылау кезеңі</h4>
+            <p class="text-sm sm:text-base text-forest-ink mt-1.5 leading-relaxed">
+              Алғашқы кезеңдерде қоғамдық тәртіпті сақтау мен адамдардың әрекеттерін бақылау күзетшілер, әскери қызметкерлер және арнайы қызмет өкілдері арқылы жүргізілді. Ақпарат негізінен көзбен бақылау және ауызша жеткізу арқылы жиналды.
+            </p>
+          </div>
+          <div class="bg-cream p-5 rounded-xl border border-cream-border">
+            <h4 class="font-bold text-forest text-base sm:text-lg">2. Ақпаратты тіркеу кезеңі (XVIII–XIX ғасырлар)</h4>
+            <p class="text-sm sm:text-base text-forest-ink mt-1.5 leading-relaxed">
+              XVIII–XIX ғасырларда мемлекеттік басқару мен полиция жүйесінің дамуына байланысты азаматтар туралы мәліметтерді құжаттау және сақтау кеңінен қолданыла бастады. Осылайша бақылау тек тікелей қадағалаумен шектелмей, ақпарат жинау жүйесіне айналды.
+            </p>
+          </div>
+          <div class="bg-cream p-5 rounded-xl border border-cream-border">
+            <h4 class="font-bold text-forest text-base sm:text-lg">3. Электрондық бақылау кезеңі (XX ғасыр)</h4>
+            <p class="text-sm sm:text-base text-forest-ink mt-1.5 leading-relaxed">
+              XX ғасырда телефон байланысы, электрондық тыңдау құралдары, бейнебақылау камералары және компьютерлік жүйелер пайда болды. Бұл ақпаратты жылдам жинауға, сақтауға және іздеуге мүмкіндік берді.
+            </p>
+          </div>
+          <div class="bg-cream p-5 rounded-xl border border-cream-border">
+            <h4 class="font-bold text-forest text-base sm:text-lg">4. Заманауи цифрлық бақылау кезеңі (XXI ғасыр)</h4>
+            <p class="text-sm sm:text-base text-forest-ink mt-1.5 leading-relaxed">
+              XXI ғасырда интернет, смартфондар, геолокация, үлкен деректер (<button type="button" class="term-trigger" data-term="big data">Big Data <span class="term-badge">ⓘ</span></button>), жасанды интеллект және биометриялық технологиялар кеңінен қолданыла бастады. Қазіргі уақытта ақпаратты жинаумен қатар, оны автоматты түрде талдау және адамдардың әрекеттерін болжау мүмкіндігі де пайда болды.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-forest/5 border-l-4 border-forest p-4 rounded-r-xl text-forest-ink">
+          Мемлекеттік бақылау уақыт өте келе қарапайым қадағалау әдістерінен күрделі цифрлық жүйелерге дейін дамыды. Бұл мемлекетке қауіпсіздікті қамтамасыз етуде жаңа мүмкіндіктер берді. Сонымен бірге азаматтардың жеке өмірі мен дербес деректерін қорғау мәселесін де өзекті етті.
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (3-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. Surveillance — Internet Policy Review: <a href="https://policyreview.info/concepts/surveillance" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://policyreview.info/concepts/surveillance</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 4: МАҚСАТЫ МЕН МІНДЕТТЕРІ -->
+    <section id="tab-4" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">4-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Мақсаты мен міндеттері</h2>
+          <p class="mt-3 text-forest-ink leading-relaxed">
+            Мемлекет цифрлық бақылауды қоғамдық және ұлттық қауіпсіздікті қамтамасыз ету, құқық бұзушылықтардың алдын алу және азаматтардың құқықтары мен заңды мүдделерін қорғау мақсатында қолданады. Цифрлық технологиялар қажетті ақпаратты жинауға, оқиғаларды анықтауға және құқыққа қарсы әрекеттердің жолын кесуге мүмкіндік береді.
+          </p>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-4">Негізгі мақсаттары:</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest text-base">1. Азаматтардың құқықтары мен мүлкін қорғау</h4>
+            <p class="text-sm text-forest-ink mt-1.5 leading-relaxed">Адамның өмірін, денсаулығын, құқықтары мен бостандықтарын және меншігін құқыққа қарсы әрекеттерден қорғау.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest text-base">2. Қоғамдық және ұлттық қауіпсіздікті қамтамасыз ету</h4>
+            <p class="text-sm text-forest-ink mt-1.5 leading-relaxed">Қоғам мен мемлекеттің қауіпсіздігін сақтауға, елдің экономикалық әлеуеті мен қорғаныс қабілетін нығайтуға жәрдемдесу.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest text-base">3. Қылмыстарды анықтау және алдын алу</h4>
+            <p class="text-sm text-forest-ink mt-1.5 leading-relaxed">Қылмыстар туралы ақпаратты анықтау, олардың алдын алу және жолын кесу.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest text-base">4. Іздестіру және сәйкестендіру</h4>
+            <p class="text-sm text-forest-ink mt-1.5 leading-relaxed">Қылмыстық жауаптылықтан жалтарып жүрген немесе хабарсыз кеткен адамдарды іздестіру, сондай-ақ заңда көзделген жағдайларда анықталған адамдарды сәйкестендіру.</p>
+          </div>
+        </div>
+
+        <div class="bg-cream-dark p-5 rounded-xl border border-cream-border">
+          <h3 class="font-bold text-forest text-base mb-1.5">Құқықтық негіз</h3>
+          <p class="text-sm sm:text-base text-forest-ink leading-relaxed">
+            Қазақстан Республикасының 1994 жылғы 15 қыркүйектегі <strong>«Жедел-іздестіру қызметі туралы» Заңының 2-бабында</strong> жедел-іздестіру қызметінің міндеттері белгіленген. Жоғарыда көрсетілген мақсаттар осы баптағы міндеттердің мазмұнына сүйеніп берілді.
+          </p>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (4-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. «Жедел-іздестіру қызметі туралы» ҚР Заңы, 2-бап: <a href="https://adilet.zan.kz/kaz/docs/Z940004000_" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z940004000_</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 5: БАҚЫЛАУ ТҮРЛЕРІ (БЕЗ ФОТОК И 3D) -->
+    <section id="tab-5" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">5-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Бақылау түрлері</h2>
+          <p class="mt-3 text-forest-ink leading-relaxed">
+            Мемлекеттік цифрлық бақылау әртүрлі техникалық құралдар мен ақпараттық жүйелер арқылы жүзеге асырылады. Олар бейнежазбаларды тіркеуге, адамның жеке басын анықтауға, байланыс деректерін және электрондық ақпаратты жинауға мүмкіндік береді.
+          </p>
+        </div>
+
+        <div class="space-y-4 mb-6">
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h3 class="font-bold text-forest text-lg">1. Бейнебақылау</h3>
+            <p class="text-sm sm:text-base text-forest-ink mt-1.5 leading-relaxed">
+              Камералар арқылы белгілі бір аумақтағы оқиғалар мен адамдардың әрекеттерін тіркеу. Бейнежазбалар құқық бұзушылықтарды анықтау және оқиғалардың мән-жайын зерттеу кезінде пайдаланылуы мүмкін.
+            </p>
+            <p class="text-xs text-forest-muted mt-2">
+              Құқықтық байланысы: «Жедел-іздестіру қызметі туралы» Заңның 1-бабы, 19) тармақшасы — адамды немесе орынды жасырын аудио- және (немесе) бейнебақылау.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h3 class="font-bold text-forest text-lg">2. Бетті тану технологиясы</h3>
+            <p class="text-sm sm:text-base text-forest-ink mt-1.5 leading-relaxed">
+              Арнайы бағдарламалар адамның бет-әлпетінің ерекшеліктерін талдап, оны деректер базасындағы ақпаратпен салыстыру арқылы жеке басын сәйкестендіреді.
+            </p>
+            <p class="text-xs text-forest-muted mt-2">
+              Құқықтық байланысы: «Дербес деректер және оларды қорғау туралы» Заңның 1-бабы — биометриялық деректер ұғымы; 7-бабының 12-тармағы — қоғамдық орындарда биометриялық деректерді пайдалану шарттары.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h3 class="font-bold text-forest text-lg">3. Биометриялық деректерді жинау</h3>
+            <p class="text-sm sm:text-base text-forest-ink mt-1.5 leading-relaxed">
+              Саусақ ізі, бет бейнесі және көздің нұрлы қабығы сияқты адамның жеке физиологиялық ерекшеліктері арқылы оны сәйкестендіру.
+            </p>
+            <p class="text-xs text-forest-muted mt-2">
+              Құқықтық байланысы: «Дербес деректер және оларды қорғау туралы» Заңның 1-бабы және 7-бабының 12-тармағы.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h3 class="font-bold text-forest text-lg">4. Компьютерлер мен серверлерден ақпарат алу</h3>
+            <p class="text-sm sm:text-base text-forest-ink mt-1.5 leading-relaxed">
+              Арнайы техникалық құралдар немесе компьютерлік бағдарламалар арқылы құрылғыларда сақталған ақпаратты жасырын алу және зерттеу.
+            </p>
+            <p class="text-xs text-forest-muted mt-2">
+              Құқықтық байланысы: «Жедел-іздестіру қызметі туралы» Заңның 1-бабы, 7) тармақшасы.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h3 class="font-bold text-forest text-lg">5. Байланыс құралдарын бақылау</h3>
+            <p class="text-sm sm:text-base text-forest-ink mt-1.5 leading-relaxed">
+              Заңда белгіленген жағдайларда телефон арқылы сөйлесулерді, байланыс желілері арқылы берілетін ақпаратты және абоненттер арасындағы қосылулар туралы мәліметтерді бақылау.
+            </p>
+            <p class="text-xs text-forest-muted mt-2">
+              Құқықтық байланысы: «Жедел-іздестіру қызметі туралы» Заңның 1-бабы, 6), 18), 20) және 21) тармақшалары.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-amber-950/5 border border-amber-900/20 rounded-xl p-4 text-sm text-forest-ink">
+          <strong class="text-forest">Құқықтық ескерту:</strong> Жоғарыда аталған бақылау тәсілдерінің барлығы бірдей еркін қолданылмайды. Әсіресе адамның жеке өміріне, хат-хабарларына және байланыс құпиясына қатысты жасырын іс-шаралар заңда белгіленген негіздер мен тәртіпке сәйкес жүргізілуі тиіс.
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (5-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. «Дербес деректер және оларды қорғау туралы» ҚР Заңы: <a href="https://adilet.zan.kz/kaz/docs/Z1300000094" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z1300000094</a></li>
+            <li>2. «Жедел-іздестіру қызметі туралы» ҚР Заңы: <a href="https://adilet.zan.kz/kaz/docs/Z940004000_" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z940004000_</a></li>
+            <li>3. БҰҰ Адам құқықтары жөніндегі кеңесінің A/HRC/RES/54/21 қарары: <a href="https://digitallibrary.un.org/record/4025243/files/A_HRC_RES_54_-21-EN.pdf" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://digitallibrary.un.org/record/4025243/files/A_HRC_RES_54_-21-EN.pdf</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 6: МЕМЛЕКЕТ ЖӘНЕ ҚАУІПСІЗДІК -->
+    <section id="tab-6" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">6-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Мемлекет және қауіпсіздік</h2>
+        </div>
+
+        <div class="bg-cream p-5 rounded-xl border border-cream-border mb-6 space-y-3 text-forest-ink leading-relaxed">
+          <h3 class="font-serif text-xl font-bold text-forest">Мемлекеттің қауіпсіздікті қамтамасыз ету жөніндегі міндеттері</h3>
+          <p><strong>Мемлекеттік қауіпсіздік</strong> – мемлекеттің тәуелсіздігін, аумақтық тұтастығын, конституциялық құрылысын, қоғам мен азаматтардың қауіпсіздігін ішкі және сыртқы қауіптерден қорғауға бағытталған қызмет.</p>
+          <p>Қазақстан Республикасының мемлекеті ұлттық қауіпсіздікті қамтамасыз етуге, қоғамдық тәртіпті сақтауға, құқық бұзушылықтардың алдын алуға және азаматтардың құқықтары мен бостандықтарын қорғауға міндетті.</p>
+          <p>Қазақстан Республикасының <strong>«Ұлттық қауіпсіздігі туралы» Заңына</strong> сәйкес, ұлттық қауіпсіздікті қамтамасыз етудің негізгі мақсаты – елдің ұлттық мүдделерін нақты және ықтимал қауіптерден қорғау.</p>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-4">Мемлекеттің негізгі міндеттері:</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest text-sm mb-1.5">1. Ұлттық мүдделерді қорғау</h4>
+            <p class="text-sm text-forest-ink">Мемлекеттің тәуелсіздігін, егемендігін және аумақтық тұтастығын сақтау.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest text-sm mb-1.5">2. Қоғамдық қауіпсіздікті қамтамасыз ету</h4>
+            <p class="text-sm text-forest-ink">Құқық бұзушылықтар мен қылмыстардың алдын алу, қоғамдық тәртіпті қорғау.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest text-sm mb-1.5">3. Қауіптерді анықтау және болдырмау</h4>
+            <p class="text-sm text-forest-ink">Ұлттық қауіпсіздікке төнетін қатерлерді уақытында анықтау, талдау және олардың алдын алу.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest text-sm mb-1.5">4. Азаматтардың құқықтарын қорғау</h4>
+            <p class="text-sm text-forest-ink">Адамның өмірін, денсаулығын, құқықтары мен бостандықтарын қорғау.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border md:col-span-2">
+            <h4 class="font-bold text-forest text-sm mb-1.5">5. Ақпараттық қауіпсіздікті қамтамасыз ету</h4>
+            <p class="text-sm text-forest-ink">Ақпараттық кеңістікті, ақпараттық жүйелерді және мемлекеттің ақпараттық ресурстарын қорғау.</p>
+          </div>
+        </div>
+
+        <div class="space-y-4 text-forest-ink leading-relaxed">
+          <h3 class="font-serif text-xl font-bold text-forest">Цифрлық технологиялардың рөлі</h3>
+          <p>Қазіргі уақытта мемлекет қауіпсіздікті қамтамасыз ету үшін бейнебақылау жүйелерін, ақпараттық деректер базаларын, цифрлық сәйкестендіру құралдарын және жедел-іздестіру технологияларын пайдалана алады. Бұл құралдар құқық бұзушылықтарды анықтауға және ықтимал қауіптердің алдын алуға көмектеседі.</p>
+          <p>Алайда қауіпсіздікті қамтамасыз ету мемлекеттік органдарға азаматтардың құқықтарын шексіз шектеу құқығын бермейді. <strong>Қазақстан Республикасы Конституциясының 41-бабына</strong> сәйкес, адамның құқықтары мен бостандықтары тек заңмен және қажетті шамада ғана шектелуі мүмкін.</p>
+          <div class="bg-forest text-cream p-5 rounded-xl">
+            <strong>Негізгі тұжырым:</strong> мемлекеттің міндеті – қауіпсіздікті қамтамасыз ету ғана емес, оны жүзеге асыру барысында адамның конституциялық құқықтары мен бостандықтарын сақтау.
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (6-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. «Ұлттық қауіпсіздігі туралы» ҚР Заңы: <a href="https://adilet.zan.kz/kaz/docs/Z1200000527" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z1200000527</a></li>
+            <li>2. Қазақстан Республикасының Конституциясы: <a href="https://adilet.zan.kz/kaz/docs/K2600000000" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/K2600000000</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 7: ЖЕКЕ ӨМІР ҚҰҚЫҒЫ -->
+    <section id="tab-7" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">7-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Жеке өмір құқығы</h2>
+        </div>
+
+        <div class="space-y-4 text-forest-ink leading-relaxed mb-6">
+          <h3 class="font-serif text-xl font-bold text-forest">Жеке өмірге қол сұғылмау құқығының мазмұны және маңызы</h3>
+          <p>
+            <button type="button" class="term-trigger" data-term="жеке өмір құқығы">Жеке өмірге қол сұғылмау құқығы <span class="term-badge">ⓘ</span></button> – адамның жеке және отбасылық өміріне, жеке мәліметтеріне, хат-хабарларына, телефон арқылы сөйлесулеріне және басқа да құпия ақпараттарына заңсыз немесе негізсіз араласудан қорғалу құқығы.
+          </p>
+          <p>Бұл құқық адамның жеке кеңістігін, дербестігін және қадір-қасиетін қорғауға бағытталған негізгі адам құқықтарының бірі болып табылады.</p>
+        </div>
+
+        <h4 class="font-bold text-forest text-base mb-3">Жеке өмірге қол сұғылмау құқығы мыналарды қамтиды:</h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h5 class="font-bold text-forest text-sm mb-1">1. Жеке және отбасылық құпия</h5>
+            <p class="text-sm text-forest-ink">Адамның жеке өмірі мен отбасылық қатынастары туралы ақпараттың қорғалуы.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h5 class="font-bold text-forest text-sm mb-1">2. Хат-хабар және байланыс құпиясы</h5>
+            <p class="text-sm text-forest-ink">Телефон сөйлесулері, электрондық хаттар, хабарламалар және басқа байланыс түрлерінің құпиялылығы.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h5 class="font-bold text-forest text-sm mb-1">3. Дербес деректерді қорғау</h5>
+            <p class="text-sm text-forest-ink">Адамның жеке мәліметтерін заңсыз жинаудан, өңдеуден, сақтаудан және пайдаланудан қорғау.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h5 class="font-bold text-forest text-sm mb-1">4. Жеке кеңістікті қорғау</h5>
+            <p class="text-sm text-forest-ink">Адамның жеке өміріне және тұрғын үйіне негізсіз араласуға жол бермеу.</p>
+          </div>
+        </div>
+
+        <div class="bg-cream p-5 rounded-xl border border-cream-border mb-6 space-y-2.5 text-forest-ink leading-relaxed">
+          <h3 class="font-serif text-xl font-bold text-forest">Бұл құқықтың маңызы</h3>
+          <p>Жеке өмірге қол сұғылмау құқығы адамның еркін өмір сүруіне, өз мәліметтерін бақылауына және жеке таңдау жасауына мүмкіндік береді. Ол адамның қадір-қасиетін қорғайды және мемлекеттік органдар мен басқа да тұлғалардың ақпаратты теріс пайдалануына жол бермеуге бағытталған.</p>
+          <p>Цифрлық технологиялардың дамуы жағдайында бұл құқықтың маңызы арта түсуде. Себебі адамның жеке деректері интернетте, электрондық жүйелерде және мемлекеттік деректер базаларында сақталуы мүмкін. Оларды заңсыз жинау немесе пайдалану адамның жеке өміріне қауіп төндіреді.</p>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-3">Қазақстан Республикасындағы құқықтық кепілдіктер</h3>
+        <div class="space-y-3 mb-6">
+          <div class="p-4 rounded-xl bg-cream-light border-l-4 border-forest text-sm sm:text-base text-forest-ink">
+            <strong>Конституцияның 21-бабы</strong> жеке өмірге, отбасылық құпияға және цифрлық технологияларды қолдануды қоса алғанда, дербес деректерді заңсыз жинаудан, өңдеуден, сақтаудан және пайдаланудан қорғайды.
+          </div>
+          <div class="p-4 rounded-xl bg-cream-light border-l-4 border-forest text-sm sm:text-base text-forest-ink">
+            <strong>Конституцияның 41-бабы</strong> адамның құқықтары мен бостандықтарын тек заңмен және қажетті шамада ғана шектеуге мүмкіндік береді.
+          </div>
+          <div class="p-4 rounded-xl bg-cream-light border-l-4 border-forest text-sm sm:text-base text-forest-ink">
+            <strong>Азаматтық және саяси құқықтар туралы халықаралық пактінің 17-бабы</strong> адамның жеке және отбасылық өміріне, тұрғын үйіне және хат-хабарларына заңсыз немесе еркін түрде араласуға тыйым салады.
+          </div>
+        </div>
+
+        <div class="bg-forest text-cream p-5 rounded-xl">
+          <strong>Негізгі тұжырым:</strong> жеке өмірге қол сұғылмау құқығы мемлекеттік қауіпсіздікке қарсы қойылмайды. Керісінше, қауіпсіздікті қамтамасыз ету барысында да бұл құқық сақталуы тиіс. Мемлекеттік бақылау заңды негізге, қажеттілікке және мөлшерлестік қағидатына сәйкес жүргізілуі керек.
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (7-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. Қазақстан Республикасының Конституциясы: <a href="https://adilet.zan.kz/kaz/docs/K2600000000" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/K2600000000</a></li>
+            <li>2. Азаматтық және саяси құқықтар туралы халықаралық пакт: <a href="https://prg.kz/document/?doc_id=30015135" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://prg.kz/document/?doc_id=30015135</a></li>
+            <li>3. БҰҰ Адам құқықтары жөніндегі кеңесінің A/HRC/RES/48/4 қарары: <a href="https://mandates.un.org/mandate/A/HRC/RES/48/4" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://mandates.un.org/mandate/A/HRC/RES/48/4</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 8: ҚҰҚЫҚТЫҚ ШЕКТЕУЛЕР -->
+    <section id="tab-8" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">8-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Құқықтық шектеулер</h2>
+          <p class="mt-3 text-forest-ink leading-relaxed">
+            Мемлекет цифрлық бақылауды қоғамдық қауіпсіздікті қамтамасыз ету және құқық бұзушылықтардың алдын алу мақсатында қолдана алады. Алайда мұндай бақылау заң талаптарына сай жүргізіліп, азаматтардың құқықтарын негізсіз шектемеуі тиіс.
+          </p>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-4">1. Цифрлық бақылауға қойылатын негізгі құқықтық талаптар</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest"><button type="button" class="term-trigger" data-term="заңдылық">Заңдылық <span class="term-badge">ⓘ</span></button></h4>
+            <p class="text-sm text-forest-ink mt-1.5">Мемлекеттік органдар цифрлық бақылауды тек заңда белгіленген негіздер мен тәртіпке сәйкес жүргізуі керек.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest"><button type="button" class="term-trigger" data-term="нақты мақсат">Нақты мақсат <span class="term-badge">ⓘ</span></button></h4>
+            <p class="text-sm text-forest-ink mt-1.5">Азаматтардың деректері алдын ала белгіленген заңды мақсат үшін ғана жиналып, пайдаланылуы тиіс.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest"><button type="button" class="term-trigger" data-term="мөлшерлестік">Қажеттілік пен мөлшерлестік <span class="term-badge">ⓘ</span></button></h4>
+            <p class="text-sm text-forest-ink mt-1.5">Бақылау мақсатына жету үшін қажетті көлемде ғана жүргізілуі керек. Азаматтардың жеке өміріне шамадан тыс араласуға жол берілмеуі тиіс.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-cream border border-cream-border">
+            <h4 class="font-bold text-forest">Деректерді қорғау</h4>
+            <p class="text-sm text-forest-ink mt-1.5">Жиналған ақпарат рұқсатсыз пайдаланудан, таралудан және заңсыз қол жеткізуден қорғалуы қажет.</p>
+          </div>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-3">2. Қазақстан Республикасындағы құқықтық негіздер</h3>
+        <ul class="space-y-2.5 bg-cream p-5 rounded-xl border border-cream-border text-sm sm:text-base text-forest-ink mb-6">
+          <li>• <strong>Қазақстан Республикасының Конституциясы</strong> – адамның жеке өміріне қол сұғылмау құқығын және құқықтар мен бостандықтарды қорғау кепілдіктерін белгілейді.</li>
+          <li>• <strong>«Дербес деректер және оларды қорғау туралы» заң</strong> – азаматтардың деректерін жинау, өңдеу, пайдалану және қорғау тәртібін реттейді.</li>
+          <li>• <strong>«Жедел-іздестіру қызметі туралы» заң</strong> – уәкілетті органдардың жедел-іздестіру шараларын жүргізу негіздері мен тәртібін белгілейді.</li>
+        </ul>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-3">3. Заңды бақылау мен құқықты бұзудың айырмашылығы</h3>
+        <div class="overflow-x-auto mb-6 rounded-xl border border-cream-border">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-forest text-cream">
+                <th class="p-3.5 font-semibold w-1/2">Заң талаптарына сай бақылау</th>
+                <th class="p-3.5 font-semibold w-1/2">Құқықты бұзу қаупі</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-cream-border bg-cream-light text-forest-ink">
+              <tr>
+                <td class="p-3.5">✓ Нақты заңды негіз бар</td>
+                <td class="p-3.5 text-red-900">✕ Заңды негіз жоқ</td>
+              </tr>
+              <tr>
+                <td class="p-3.5">✓ Бақылау мақсаты анық</td>
+                <td class="p-3.5 text-red-900">✕ Ақпарат белгісіз мақсатта жиналады</td>
+              </tr>
+              <tr>
+                <td class="p-3.5">✓ Қажетті көлемде жүргізіледі</td>
+                <td class="p-3.5 text-red-900">✕ Артық ақпарат жиналады</td>
+              </tr>
+              <tr>
+                <td class="p-3.5">✓ Деректер қорғалады</td>
+                <td class="p-3.5 text-red-900">✕ Деректер заңсыз таралуы мүмкін</td>
+              </tr>
+              <tr>
+                <td class="p-3.5">✓ Мемлекеттік органның әрекетіне шағымдануға болады</td>
+                <td class="p-3.5 text-red-900">✕ Әрекеттерге бақылау жасалмайды</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-cream p-5 rounded-xl border border-cream-border">
+            <h4 class="font-bold text-forest text-base mb-2">4. Практикалық мысал</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Қалада қылмыстың алдын алу үшін бейнебақылау камералары орнатылды делік. Бұл қоғамдық қауіпсіздікті қамтамасыз етуге бағытталған заңды шара болуы мүмкін. Алайда камералар арқылы жиналған бейнежазбалар заңды негізсіз басқа мақсатта пайдаланылса немесе азаматтардың келісімінсіз таратылса, олардың құқықтары бұзылуы мүмкін. Демек, цифрлық бақылаудың заңдылығы оның мақсатына ғана емес, ақпаратты жинау, сақтау және пайдалану тәртібіне де байланысты.
+            </p>
+          </div>
+          <div class="bg-forest text-cream p-5 rounded-xl flex flex-col justify-center">
+            <h4 class="font-bold text-base mb-2">5. Бөлім қорытындысы</h4>
+            <p class="text-sm text-cream/95 leading-relaxed">
+              Мемлекеттік цифрлық бақылау заңға сәйкес және қажетті көлемде жүргізілуі тиіс. Қоғамдық қауіпсіздікті қамтамасыз ету азаматтардың құқықтары мен жеке өміріне негізсіз араласуға жол бермеуі керек. Мемлекет қауіпсіздік пен адам құқықтарының арасындағы тепе-теңдікті сақтауға міндетті.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (8-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. «Дербес деректер және оларды қорғау туралы» ҚР Заңы: <a href="https://adilet.zan.kz/kaz/docs/Z1300000094" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z1300000094</a></li>
+            <li>2. Қазақстан Республикасының Конституциясы: <a href="https://adilet.zan.kz/kaz/docs/K2600000000" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/K2600000000</a></li>
+            <li>3. «Жедел-іздестіру қызметі туралы» ҚР Заңы: <a href="https://adilet.zan.kz/kaz/docs/Z940004000_" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z940004000_</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 9: ТЕОРИЯЛЫҚ НЕГІЗДЕР -->
+    <section id="tab-9" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">9-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Теориялық негіздер</h2>
+          <p class="mt-3 text-forest-ink leading-relaxed">
+            Мемлекеттік цифрлық бақылауды түсіну үшін мемлекет және құқық теориясындағы негізгі ұғымдарды қарастыру қажет. Оларға мемлекеттің функциялары, мемлекеттік билік, құқықтық мемлекет және адам құқықтары жатады. Бұл ұғымдар цифрлық технологиялардың мемлекеттік басқаруға қалай әсер ететінін түсіндіреді.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h3 class="font-bold text-forest text-base mb-1.5">1. Мемлекеттің функциялары</h3>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Мемлекеттің функциялары – мемлекеттің негізгі міндеттері мен қызмет бағыттары. Ішкі функцияларға қоғамдық тәртіпті сақтау, қауіпсіздікті қамтамасыз ету және азаматтардың құқықтарын қорғау жатады. Цифрлық бақылау осы функцияларды жүзеге асыруға көмектеседі. Мысалы, бейнебақылау камералары арқылы қоғамдық орындардағы құқық бұзушылықтарды анықтауға болады.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h3 class="font-bold text-forest text-base mb-1.5">2. Мемлекеттік билік</h3>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Мемлекеттік билік – мемлекеттің қоғамды басқару және бүкіл қоғам үшін міндетті шешімдер қабылдау мүмкіндігі. Цифрлық технологиялар мемлекеттік органдарға ақпаратты жылдам жинауға, өңдеуге және талдауға мүмкіндік береді. Бұл мемлекеттік басқарудың тиімділігін арттырады. Сонымен қатар цифрлық мүмкіндіктер мемлекеттік биліктің заңмен белгіленген шектерін өзгертпейді.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h3 class="font-bold text-forest text-base mb-1.5">3. Құқықтық мемлекет</h3>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              <button type="button" class="term-trigger" data-term="құқықтық мемлекет">Құқықтық мемлекет <span class="term-badge">ⓘ</span></button> – мемлекеттік органдардың қызметі заңға негізделетін және адам құқықтары қорғалатын мемлекет. Мұндай мемлекетте мемлекеттік билік заңмен шектеледі, ал мемлекеттік органдар өз әрекеттері үшін жауап береді. Сондықтан цифрлық бақылау да құқықтық нормаларға сәйкес жүзеге асырылуы қажет.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-cream border border-cream-border">
+            <h3 class="font-bold text-forest text-base mb-1.5">4. Адам құқықтары</h3>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Адам құқықтары – әрбір адамның мемлекет тарапынан танылуға және қорғалуға тиіс негізгі құқықтары мен бостандықтары. Цифрлық бақылау жағдайында жеке өмірге қол сұғылмау, хат-хабар құпиясы және дербес деректерді қорғау құқықтары ерекше маңызға ие. Бұл құқықтар цифрлық технологияларды пайдалану кезінде де сақталуы тиіс.
+            </p>
+          </div>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-3">Дәстүрлі және цифрлық ортадағы айырмашылық</h3>
+        <div class="overflow-x-auto mb-6 rounded-xl border border-cream-border">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-forest text-cream">
+                <th class="p-3.5 font-semibold">Теориялық ұғым</th>
+                <th class="p-3.5 font-semibold">Дәстүрлі орта</th>
+                <th class="p-3.5 font-semibold">Цифрлық орта</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-cream-border bg-cream-light text-forest-ink">
+              <tr>
+                <td class="p-3.5 font-semibold text-forest">Мемлекет функциялары</td>
+                <td class="p-3.5">Қоғамдық тәртіпті дәстүрлі әдістермен сақтау</td>
+                <td class="p-3.5">Цифрлық құралдар арқылы бақылау және талдау</td>
+              </tr>
+              <tr>
+                <td class="p-3.5 font-semibold text-forest">Мемлекеттік билік</td>
+                <td class="p-3.5">Ақпаратты тікелей жинау және басқару</td>
+                <td class="p-3.5">Ақпаратты автоматты жинау және өңдеу</td>
+              </tr>
+              <tr>
+                <td class="p-3.5 font-semibold text-forest">Құқықтық мемлекет</td>
+                <td class="p-3.5">Билік заң талаптарына бағынады</td>
+                <td class="p-3.5">Цифрлық бақылау да заңмен реттеледі</td>
+              </tr>
+              <tr>
+                <td class="p-3.5 font-semibold text-forest">Адам құқықтары</td>
+                <td class="p-3.5">Жеке өмір мен хат-хабарды қорғау</td>
+                <td class="p-3.5">Жеке деректер мен цифрлық ақпаратты қорғау</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bg-cream p-5 rounded-xl border border-cream-border mb-8 text-forest-ink leading-relaxed">
+          <h4 class="font-bold text-forest mb-1.5">Теориялық қорытынды</h4>
+          <p>
+            Цифрлық технологиялар мемлекеттің негізгі белгілерін – халықты, аумақты, егемендікті және жария билікті өзгертпейді. Олар мемлекеттің функцияларын орындау және мемлекеттік билікті жүзеге асыру тәсілдерін жаңартады. Сондықтан мемлекеттік цифрлық бақылау мемлекеттің негізгі міндеттеріне қызмет етіп, құқықтық мемлекет қағидаттары мен адам құқықтарына сәйкес жүзеге асырылуы керек.
+          </p>
+        </div>
+
+        <div class="pt-6 border-t border-cream-border">
+          <h3 class="font-serif text-xl font-bold text-forest mb-2">
+            Surveillance Studies аясындағы 8 тұжырымдама
+          </h3>
+          <p class="text-sm text-forest-muted mb-5">
+            «Цифрлық бақылаудың пайда болуы» туралы бір ғана теория жоқ. Бұл тақырыпты әдетте surveillance studies аясында түсіндіреді.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <h4 class="font-bold text-forest text-sm mb-1">1. <button type="button" class="term-trigger" data-term="паноптикон">Паноптикон <span class="term-badge">ⓘ</span></button> және тәртіптік қоғам (Бентам, 1791; Фуко, 1975)</h4>
+              <p class="text-xs sm:text-sm text-forest-ink leading-relaxed">
+                Джереми Бентам 1791 жылы жүйенің ұйғарымын ұсынды: бақылаушы көрінбейді, ал бақыланатын адам кез келген сәтте қаралып жатқанын болжайды. Мишель Фуко «Қадағалау және жазалау» (1975) еңбегінде мұны қазіргі билік механизмінің үлгісі деп көрсетті: адам сырттан күш көрмей-ақ өзін-өзі реттейді. Цифрлық камералар мен деректер базасы осы идеяның техникалық жалғасы ретінде қарастырылады.
+              </p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <h4 class="font-bold text-forest text-sm mb-1">2. Мемлекеттің ақпарат жинауы (Гидденс)</h4>
+              <p class="text-xs sm:text-sm text-forest-ink leading-relaxed">
+                Энтони Гидденс бақылауды ұлттық мемлекеттің құрылуымен байланыстырады: халықты санау, тіркеу, құжаттау мемлекетке басқару үшін қажет болды. Бұл тұрғыдан цифрлық бақылау – ескі тіркеу жүйелерінің автоматтандырылған түрі.
+              </p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <h4 class="font-bold text-forest text-sm mb-1">3. Бақылау қоғамы (Делез, 1990)</h4>
+              <p class="text-xs sm:text-sm text-forest-ink leading-relaxed">
+                Жиль Делез (1990) тәртіптік қоғамнан «бақылау қоғамына» көшуді сипаттады: бақылау енді жабық мекемелермен (түрме, мектеп, зауыт) шектелмейді, ол үздіксіз және желі арқылы жүреді.
+              </p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <h4 class="font-bold text-forest text-sm mb-1">4. <button type="button" class="term-trigger" data-term="датавейланс">Датавейланс <span class="term-badge">ⓘ</span></button> (Кларк, 1988)</h4>
+              <p class="text-xs sm:text-sm text-forest-ink leading-relaxed">
+                Роджер Кларк адамды тікелей қараудың орнына оның деректерін (төлем, байланыс, орын) жүйелі түрде жинау мен талдауды «dataveillance» деп атады. Цифрлық бақылаудың өзіндік ерекшелігі осында.
+              </p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <h4 class="font-bold text-forest text-sm mb-1">5. Бақылау жиынтығы және әлеуметтік іріктеу (Хаггерти–Эриксон, 2000; Лайон)</h4>
+              <p class="text-xs sm:text-sm text-forest-ink leading-relaxed">
+                Хаггерти мен Эриксон (2000) бақылауды бір орталықтың құралы емес, көптеген бөлек жүйелердің (камера, банк, интернет) бірігуі деп сипаттады. Дэвид Лайон бұған «әлеуметтік іріктеуді» қосады: деректер адамдарды санаттарға бөліп, оларға әртүрлі қарым-қатынас жасауға мүмкіндік береді.
+              </p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <h4 class="font-bold text-forest text-sm mb-1">6. <button type="button" class="term-trigger" data-term="синоптикон">Синоптикон <span class="term-badge">ⓘ</span></button> (Матисен, 1997)</h4>
+              <p class="text-xs sm:text-sm text-forest-ink leading-relaxed">
+                Томас Матисен керісінше үдерісті атады: көпшілік аз санды адамдарды (мысалы, бұқаралық ақпарат құралдары арқылы) бақылайды. Яғни бақылау тек жоғарыдан төмен емес.
+              </p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <h4 class="font-bold text-forest text-sm mb-1">7. Бақылау капитализмі (Зубофф, 2019)</h4>
+              <p class="text-xs sm:text-sm text-forest-ink leading-relaxed">
+                Шошана Зубофф бақылаудың кеңеюін экономикалық себеппен түсіндіреді: компаниялар пайдаланушы мінез-құлқының деректерін жинап, болжау өнімі ретінде сатады. Бұл жағдайда цифрлық бақылаудың басты қозғаушысы – нарық.
+              </p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <h4 class="font-bold text-forest text-sm mb-1">8. Қауіпсіздендіру тұжырымдамасы (2001 ж. кейін)</h4>
+              <p class="text-xs sm:text-sm text-forest-ink leading-relaxed">
+                2001 жылғы 11 қыркүйектен кейін биометрия, бейнебақылау және деректер жинау терроризмге қарсы қауіпсіздік дәлелімен жылдам кеңейді. Бұл бағыт бақылауды «қауіп-қатерден қорғау» ретінде әділдендіруді зерттейді.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-forest/5 border-l-4 border-forest p-4 rounded-r-xl text-sm text-forest-ink">
+            <strong>Қысқаша қорытынды:</strong> пайда болуының негізгі факторлары – (1) мемлекеттің басқару қажеттілігі, (2) технологияның арзандауы мен дамуы (камера, ЖИ, биометрия), (3) коммерциялық пайда, (4) қауіпсіздік дәлелі. Көптеген зерттеушілер бұл факторлардың бірін емес, олардың бірлесуін басты себеп санайды.
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (9-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. Қазақстан Республикасының Конституциясы: <a href="https://adilet.zan.kz/kaz/docs/K2600000000" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/K2600000000</a></li>
+            <li>2. Биекенов Н.А. «Мемлекет және құқық теориясы» (2022): <a href="https://lib.kaznuvhi.edu.kz/lib/?e_kls=%D2%9B%D2%B1%D2%9B%D1%8B%D2%9B%D1%82%D1%8B%D2%9B+%D0%BC%D0%B5%D0%BC%D0%BB%D0%B5%D0%BA%D0%B5%D1%82+&e_sort=god_desc&e_viewdb=EK" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://lib.kaznuvhi.edu.kz/lib/</a></li>
+            <li>3. Қаратаева А.М. «Қазіргі кезеңде мемлекеттің функциялары: өзекті теориялық мәселелері» (2024): <a href="https://vestnik.sta-jsk.kz/index.php/jsk/article/download/42/64/149" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://vestnik.sta-jsk.kz/index.php/jsk/article/download/42/64/149</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 10: АРТЫҚШЫЛЫҚТАРЫ МЕН ТӘУЕКЕЛДЕРІ -->
+    <section id="tab-10" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">10-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Цифрлық бақылаудың артықшылықтары мен тәуекелдері</h2>
+          <p class="mt-3 text-forest-ink leading-relaxed">
+            Мемлекеттік цифрлық бақылау қоғамдық қауіпсіздікті қамтамасыз ету кезінде ақпаратты жылдам жинауға, өңдеуге және ықтимал құқық бұзушылықтарды анықтауға мүмкіндік береді. Қазақстанда мұндай технологиялар бейнебақылау және жасанды интеллект жүйелері арқылы қолданыла бастады.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+          <div class="bg-cream p-5 rounded-xl border border-cream-border space-y-3 text-sm sm:text-base text-forest-ink">
+            <h3 class="font-serif text-xl font-bold text-forest">1. Цифрлық бақылаудың артықшылықтары</h3>
+            <p><strong>Қазақстандағы нақты көрсеткіштер:</strong></p>
+            <ul class="space-y-2 list-disc pl-5">
+              <li>ҚР Ішкі істер министрлігінің <strong>2024 жылғы 28 қарашадағы</strong> мәліметі бойынша, Қазақстанда меншік нысанына қарамастан <strong>1 359 000</strong> бейнебақылау камерасы болған. Оның <strong>310 мыңы</strong> полицияның жедел басқару орталықтары мен кезекші бөлімдеріне қосылған.</li>
+              <li>Астана қаласында бейнеаналитика көмегімен іздеуде жүрген <strong>46 адам</strong>, Алматыда <strong>30 адам</strong> анықталып, ұсталған.</li>
+              <li><strong>2024 жылғы Дүниежүзілік көшпенділер ойындары</strong> кезінде Астанада көпшілік арасынан жоғалған балалар мен іздеуде жүрген адамдарды анықтауға бейнемониторинг жүйесі көмектескен.</li>
+            </ul>
+            <p class="text-sm text-forest-muted pt-1">
+              Бұл деректер цифрлық бақылаудың құқық қорғау органдарына іздестіру жұмыстарын жеделдетуге және қоғамдық қауіпсіздікті қамтамасыз етуге көмектесетінін көрсетеді.
+            </p>
+          </div>
+
+          <div class="bg-cream p-5 rounded-xl border border-cream-border space-y-3 text-sm sm:text-base text-forest-ink">
+            <h3 class="font-serif text-xl font-bold text-forest">Жасанды интеллектінің қолданылуы</h3>
+            <p>
+              <strong>2026 жылғы қарашада</strong> жарияланған Tengrinews материалы бойынша, Қазақстанда жасанды интеллект технологияларын пайдаланатын шамамен <strong>52 мың</strong> бейнебақылау камерасы бар. Олардың мүмкіндіктеріне мыналар жатады:
+            </p>
+            <ul class="space-y-1.5 list-disc pl-5">
+              <li>іздеуде жүрген және жоғалған адамдарды бет-әлпеті арқылы анықтау;</li>
+              <li>қаруға ұқсас заттарды байқау;</li>
+              <li>түтін мен өрт белгілерін анықтау;</li>
+              <li>адамдардың көп шоғырлануын және қараусыз қалған заттарды тіркеу;</li>
+              <li>көлік құралдарының қозғалысын бақылау.</li>
+            </ul>
+            <div class="bg-cream-light p-3.5 rounded-lg border border-cream-border text-sm">
+              Сонымен қатар ІІМ мәліметіне сәйкес, камера жазбалары әкімшілік құқық бұзушылық туралы істерде дәлел ретінде пайдаланылуы мүмкін. Бұл <strong>Қазақстан Республикасы Әкімшілік құқық бұзушылық туралы кодексінің 765-бабымен</strong> байланысты. <strong>Маңыздысы:</strong> дәлел ретінде бейнежазба қарастырылады, ал жасанды интеллект адамның кінәсін өздігінен анықтамайды.
+            </div>
+          </div>
+        </div>
+
+        <div class="mb-8">
+          <h3 class="font-serif text-xl font-bold text-forest mb-3">2. Цифрлық бақылаудың тәуекелдері мен ықтимал құқық бұзушылықтары</h3>
+          <p class="text-forest-ink mb-4">
+            Цифрлық бақылау жүйелері үлкен көлемдегі ақпаратпен жұмыс істейтіндіктен, оларды пайдалану кезінде ақпараттық қауіпсіздік пен дербес деректерді қорғау мәселелері туындайды.
+          </p>
+
+          <div class="bg-amber-950/5 border border-amber-900/25 rounded-xl p-5 mb-5">
+            <h4 class="font-bold text-forest text-lg mb-2">Қазақстандағы нақты мысал: дербес деректердің таралуы (Zaimer.kz оқиғасы, 2024 ж.)</h4>
+            <p class="text-sm sm:text-base text-forest-ink mb-2">
+              <strong>2024 жылғы 5 наурызда</strong> Қазақстанның Мемлекеттік техникалық қызметі Zaimer.kz микроқаржы ұйымының <strong>2 миллионнан астам</strong> клиентінің дербес деректерінің таралғанын анықтады.
+            </p>
+            <p class="text-sm font-semibold text-forest mb-1.5">ҚР Цифрлық даму министрлігінің 2024 жылғы 6 мамырдағы мәліметі бойынша:</p>
+            <ul class="space-y-1 list-disc pl-5 text-sm text-forest-ink mb-2.5">
+              <li>азаматтарға деректердің таралуы туралы <strong>eGov Mobile</strong> арқылы хабарламалар жіберілді;</li>
+              <li>осы оқиғаға байланысты министрлікке азаматтардан <strong>5 мыңнан астам</strong> өтініш түсті;</li>
+              <li>тексеру барысында дербес деректерді қорғау талаптарының бұзылғаны анықталды;</li>
+              <li>ұйымға <strong>500 АЕК</strong> мөлшерінде әкімшілік айыппұл салынды.</li>
+            </ul>
+            <p class="text-xs sm:text-sm text-forest-muted italic">
+              Бұл оқиға цифрлық жүйелерде сақталатын ақпараттың жеткілікті қорғалмауы азаматтардың жеке мәліметтерінің таралуына әкелуі мүмкін екенін көрсетеді. Бұл жағдай мемлекеттік бейнебақылау жүйесінен болған деректердің таралуы емес, бірақ цифрлық ақпаратты қорғаудың маңызын дәлелдейтін Қазақстандағы нақты мысал.
+            </p>
+          </div>
+
+          <h4 class="font-bold text-forest text-base mb-3">Негізгі 5 тәуекел:</h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <strong class="text-forest block mb-1">1. Қате сәйкестендіру</strong>
+              <p class="text-xs sm:text-sm text-forest-ink">Жасанды интеллект адамның бет-әлпетін қате танып, басқа адаммен шатастыруы мүмкін. Сондықтан алгоритм анықтаған сәйкестік қосымша тексерілуі қажет.</p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <strong class="text-forest block mb-1">2. Дербес деректердің таралуы</strong>
+              <p class="text-xs sm:text-sm text-forest-ink">Бейнежазбалар мен жеке ақпаратқа рұқсатсыз қол жеткізу азаматтардың қауіпсіздігіне зиян келтіруі мүмкін.</p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <strong class="text-forest block mb-1">3. Шамадан тыс бақылау</strong>
+              <p class="text-xs sm:text-sm text-forest-ink">Камералар мен автоматтандырылған жүйелердің кеңінен қолданылуы адамның күнделікті қозғалысы мен әрекеттері туралы ақпараттың көп көлемде жиналуына әкеледі.</p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border">
+              <strong class="text-forest block mb-1">4. Ақпаратты мақсатсыз пайдалану</strong>
+              <p class="text-xs sm:text-sm text-forest-ink">Қауіпсіздік үшін жиналған деректердің басқа мақсатта қолданылуы азаматтардың құқықтарына нұқсан келтіруі мүмкін.</p>
+            </div>
+            <div class="bg-cream p-4 rounded-xl border border-cream-border md:col-span-2">
+              <strong class="text-forest block mb-1">5. Кибершабуылдар</strong>
+              <p class="text-xs sm:text-sm text-forest-ink">Мемлекеттік және жеке ақпараттық жүйелерге жасалған шабуылдар деректердің ұрлануына немесе өзгертілуіне себеп болуы мүмкін.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-cream p-5 rounded-xl border border-cream-border space-y-2.5 text-forest-ink leading-relaxed">
+          <h3 class="font-serif text-xl font-bold text-forest">3. Қазақстанда цифрлық бақылау жүйелерін кеңейту</h3>
+          <p>
+            Қазақстанда бейнемониторинг жүйелерін одан әрі біріктіру жоспарланған. Үкіметтің <strong>2025–2030 жылдарға арналған «Заң мен тәртіп» идеологиясын ілгерілету тұжырымдамасына</strong> енгізілген жоспар бойынша, <strong>2028 жылдың төртінші тоқсанына дейін</strong> мемлекеттік және жеке меншік бейнебақылау жүйелерін, соның ішінде тұрғын үйлердің аулалары мен сауда орталықтарындағы камераларды, <strong>Ұлттық бейнемониторинг жүйесіне</strong> кезең-кезеңімен біріктіру көзделген. Бұл жоспар жасанды интеллект алгоритмдерін пайдалану арқылы жүзеге асырылуы тиіс.
+          </p>
+          <p>
+            Осылайша, цифрлық бақылау тек мемлекеттік мекемелердегі камералармен шектелмей, қоғамдық орындардағы әртүрлі бейнебақылау жүйелерін біріктіру бағытына қарай дамып келеді. Бұл қауіпсіздік мүмкіндіктерін арттырғанымен, жиналатын ақпарат көлемі мен оны қорғауға қойылатын талаптарды да күшейтеді.
+          </p>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (10-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. ҚР ІІМ мәліметі (28.11.2024): <a href="https://www.gov.kz/memleket/entities/qriim" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://www.gov.kz/memleket/entities/qriim</a></li>
+            <li>2. Tengrinews.kz материалы (қараша 2026): <a href="https://tengrinews.kz/" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://tengrinews.kz/</a></li>
+            <li>3. ҚР Цифрлық даму министрлігінің мәліметі (06.05.2024): <a href="https://www.gov.kz/memleket/entities/mdai" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://www.gov.kz/memleket/entities/mdai</a></li>
+            <li>4. ҚР Үкіметінің № 200 қаулысы (01.04.2025): <a href="https://adilet.zan.kz/kaz/docs/P2500000200" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/P2500000200</a></li>
+            <li>5. ҚР ӘҚБтК, 765-бап: <a href="https://adilet.zan.kz/kaz/docs/K1400000235" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/K1400000235</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 11: ХАЛЫҚАРАЛЫҚ ЖӘНЕ ҚАЗАҚСТАНДЫҚ ТӘЖІРИБЕ -->
+    <section id="tab-11" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">11-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Халықаралық және қазақстандық тәжірибе</h2>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-4">1. Халықаралық сот тәжірибесі және жаһандық прецеденттер</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+          <div class="bg-cream p-5 rounded-xl border border-cream-border">
+            <h4 class="font-bold text-forest text-base mb-1.5">Digital Rights Ireland (ЕО Соты, 2014)</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Байланыс деректерін жаппай сақтау директивасы <button type="button" class="term-trigger" data-term="мөлшерлестік">пропорционалдылықты <span class="term-badge">ⓘ</span></button> бұзғаны үшін жарамсыз деп танылды.
+            </p>
+          </div>
+          <div class="bg-cream p-5 rounded-xl border border-cream-border">
+            <h4 class="font-bold text-forest text-base mb-1.5">Big Brother Watch v. UK (ЕАСТ, 2021)</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Жаппай ұстап алу жүйесінде тәуелсіз қадағалау мен кепілдік жеткіліксіз деп бағаланды.
+            </p>
+          </div>
+          <div class="bg-cream p-5 rounded-xl border border-cream-border">
+            <h4 class="font-bold text-forest text-base mb-1.5">Glukhin v. Russia (ЕАСТ, 2023)</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Метродағы бетті тану арқылы адамды іздеу Конвенцияның 8 және 10-баптарын бұзды. <em>Мысал:</em> Glukhin ісінде адам метрода бейнеге түсіп, бет арқылы анықталған. Сот мұны тым ауқымды араласу деп бағалады.
+            </p>
+          </div>
+          <div class="bg-cream p-5 rounded-xl border border-cream-border">
+            <h4 class="font-bold text-forest text-base mb-1.5">Schrems (I және II) (ЕО Соты, 2015, 2020)</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Деректі АҚШ-қа беру кезінде барабар қорғау талабы нығайтылды.
+            </p>
+          </div>
+          <div class="bg-cream p-5 rounded-xl border border-cream-border md:col-span-2">
+            <h4 class="font-bold text-forest text-base mb-1.5">Сноуден жариялаған бағдарламалар (2013)</h4>
+            <p class="text-sm text-forest-ink leading-relaxed">
+              Жаппай бақылау туралы әлемдік дау туғызды.
+            </p>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto mb-8 rounded-xl border border-cream-border">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-forest text-cream">
+                <th class="p-3.5 font-semibold">Іс атауы / Оқиға</th>
+                <th class="p-3.5 font-semibold">Юрисдикция</th>
+                <th class="p-3.5 font-semibold">Жыл</th>
+                <th class="p-3.5 font-semibold">Бақылау түрі</th>
+                <th class="p-3.5 font-semibold">Негізгі қорытынды</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-cream-border bg-cream-light text-forest-ink">
+              <tr>
+                <td class="p-3.5 font-bold text-forest">Digital Rights Ireland</td>
+                <td class="p-3.5">ЕО Соты (CJEU)</td>
+                <td class="p-3.5">2014</td>
+                <td class="p-3.5">Байланыс деректерін жаппай сақтау</td>
+                <td class="p-3.5">Пропорционалдылық бұзылған; директива жарамсыз.</td>
+              </tr>
+              <tr>
+                <td class="p-3.5 font-bold text-forest">Schrems I &amp; II</td>
+                <td class="p-3.5">ЕО Соты (CJEU)</td>
+                <td class="p-3.5">2015, 2020</td>
+                <td class="p-3.5">Деректерді АҚШ-қа беру</td>
+                <td class="p-3.5">Шетелге берілетін деректерге барабар құқықтық қорғау міндетті.</td>
+              </tr>
+              <tr>
+                <td class="p-3.5 font-bold text-forest">Big Brother Watch v. UK</td>
+                <td class="p-3.5">ЕАСТ (ECtHR)</td>
+                <td class="p-3.5">2021</td>
+                <td class="p-3.5">Жаппай электрондық ұстап алу</td>
+                <td class="p-3.5">Тәуелсіз қадағалау мен рәсімдік кепілдіктер жеткіліксіз.</td>
+              </tr>
+              <tr>
+                <td class="p-3.5 font-bold text-forest">Glukhin v. Russia</td>
+                <td class="p-3.5">ЕАСТ (ECtHR)</td>
+                <td class="p-3.5">2023</td>
+                <td class="p-3.5">Метрода бет-әлпетті тану</td>
+                <td class="p-3.5">Адам құқықтары конвенциясының 8 және 10-баптары бұзылды.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bg-cream p-5 sm:p-6 rounded-xl border border-cream-border mb-8">
+          <h3 class="font-serif text-xl font-bold text-forest mb-2">
+            2. Халықаралық статистика: 1000 адамға шаққандағы бейнебақылау камераларының саны
+          </h3>
+          <p class="text-xs sm:text-sm text-forest-muted mb-4">
+            Өлшем бірлігі: 1000 тұрғынға шаққандағы камера саны. <strong>Ескерту:</strong> дерек жылдары әртүрлі (2019 және 2024 жж.), сондықтан қалаларды бірдей кезеңдегідей қатаң салыстыруға болмайды.
+          </p>
+
+          <div id="camera-density-chart" class="space-y-3 my-4"></div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-5 pt-4 border-t border-cream-border text-sm text-forest-ink">
+            <div class="bg-cream-light p-4 rounded-xl border border-cream-border">
+              <strong class="text-forest block mb-1">Қазақстан бойынша көрсеткіш:</strong>
+              <p>Салыстыруға арналған расталған дерек табылмады, ресми дереккөз қажет.</p>
+            </div>
+            <div class="bg-cream-light p-4 rounded-xl border border-cream-border">
+              <strong class="text-forest block mb-1">Қылмыс деңгейімен байланысы (Statista / Comparitech):</strong>
+              <p>
+                АҚШ-тың 50 ірі қаласында шамамен <strong>537 000 камера</strong> бар, орташа есеппен 1000 адамға <strong>11 камера</strong>. Камера саны жоғары қалалар үшін де қылмыс деңгейімен тұрақты байланыс табылмаған: зерттеушілер камералар саны мен қылмыстың азаюы арасында аз байланыс көрген (Statista). <em>Мысал:</em> Лондонда 1000 адамға 68,4 камера, бұл Берлиннен шамамен 6 есе көп, бірақ нәтижесінде қауіпсіздіктің сондай есе артқаны дәлелденбеген.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-4 text-xs text-forest-muted flex flex-wrap items-center gap-3">
+            <span>Дереккөздер:</span>
+            <a href="https://www.comparitech.com/vpn-privacy/the-worlds-most-surveilled-cities/" target="_blank" rel="noopener noreferrer" class="text-forest underline font-semibold">Comparitech Research →</a>
+            <a href="https://www.statista.com/" target="_blank" rel="noopener noreferrer" class="text-forest underline font-semibold">Statista →</a>
+          </div>
+        </div>
+
+        <div class="bg-cream p-5 sm:p-6 rounded-xl border border-cream-border">
+          <h3 class="font-serif text-xl font-bold text-forest mb-3">3. Қазақстан тәжірибесі</h3>
+          <p class="text-sm sm:text-base text-forest-ink leading-relaxed">
+            Қазақстанда заңда кепілдіктер бар, ал тәжірибеде жүйелер кеңейіп келеді. Ашық сұрақтар: сақтау мерзімі, қолжетімділік тәртібі, тәуелсіз қадағалау. Нақты мәліметтер мен заңнамалық өзгерістерді ресми дереккөзден тексеру қажет.
+          </p>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (11-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. CJEU — Digital Rights Ireland: <a href="https://curia.europa.eu/" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://curia.europa.eu/</a></li>
+            <li>2. ECtHR — Big Brother Watch &amp; Glukhin: <a href="https://hudoc.echr.coe.int/" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://hudoc.echr.coe.int/</a></li>
+            <li>3. Comparitech: <a href="https://www.comparitech.com/vpn-privacy/the-worlds-most-surveilled-cities/" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://www.comparitech.com/vpn-privacy/the-worlds-most-surveilled-cities/</a></li>
+            <li>4. ҚР Конституциясы және «Дербес деректер туралы» Заң: <a href="https://adilet.zan.kz/kaz/docs/Z1300000094" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z1300000094</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 12: ҚОРЫТЫНДЫ ЖӘНЕ ҰСЫНЫСТАР -->
+    <section id="tab-12" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">12-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Қорытынды және ұсыныстар</h2>
+        </div>
+
+        <div class="bg-cream p-5 sm:p-6 rounded-xl border border-cream-border mb-6 space-y-3 text-forest-ink leading-relaxed">
+          <p>
+            Зерттеу нәтижелері мемлекеттік цифрлық бақылаудың қоғамдық қауіпсіздікті нығайтуға ықпал ететінін, бірақ оның заңдылық, нақты мақсат, қажеттілік және мөлшерлестік шектерінде ғана тиімді әрі құқықтық тұрғыдан дұрыс болатынын көрсетеді.
+          </p>
+          <p>
+            Қауіпсіздік пен жеке өмірге қол сұғылмау құқығы бір-біріне қарсы қойылмай, теңгерімді түрде қамтамасыз етілуі тиіс.
+          </p>
+        </div>
+
+        <h3 class="font-serif text-xl font-bold text-forest mb-4">Ұсыныстар:</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-cream p-4 rounded-xl border border-cream-border">
+            <strong class="text-forest block mb-1">1. Заңды негіз бен мақсатты нақтылау</strong>
+            <p class="text-sm text-forest-ink">Цифрлық бақылау мен бейнеаналитиканы қолданудың нақты заңды негіздерін және рұқсат етілген мақсаттарын айқын белгілеу.</p>
+          </div>
+          <div class="bg-cream p-4 rounded-xl border border-cream-border">
+            <strong class="text-forest block mb-1">2. Дербес деректерді қорғауды күшейту</strong>
+            <p class="text-sm text-forest-ink">Ақпараттық жүйелердегі деректерді шифрлау, киберқауіпсіздікті сақтау және таралуына жол бермеу шараларын күшейту.</p>
+          </div>
+          <div class="bg-cream p-4 rounded-xl border border-cream-border">
+            <strong class="text-forest block mb-1">3. Қолжетімділікті бақылау және журналдау</strong>
+            <p class="text-sm text-forest-ink">Бейнежазбалар мен дерекқорларға қол жеткізуді журналдау және рұқсатсыз қарауға жол бермеу.</p>
+          </div>
+          <div class="bg-cream p-4 rounded-xl border border-cream-border">
+            <strong class="text-forest block mb-1">4. Сақтау мерзімдерін шектеу</strong>
+            <p class="text-sm text-forest-ink">Жиналған бейнежазбалар мен өзге де цифрлық мәліметтердің сақталу мерзімін нақты шектеу.</p>
+          </div>
+          <div class="bg-cream p-4 rounded-xl border border-cream-border">
+            <strong class="text-forest block mb-1">5. Тәуелсіз қадағалау және тексеру</strong>
+            <p class="text-sm text-forest-ink">Жасанды интеллект шығарған сәйкестіктерді міндетті түрде адамның қайта тексеруі және тәуелсіз құқықтық қадағалау орнату.</p>
+          </div>
+          <div class="bg-cream p-4 rounded-xl border border-cream-border">
+            <strong class="text-forest block mb-1">6. Хабардар ету және шағымдану мүмкіндігі</strong>
+            <p class="text-sm text-forest-ink">Азаматтарды бақылау туралы хабардар ету және құқық бұзылған жағдайда тиімді шағымдану тетіктерін қамтамасыз ету.</p>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-cream-border">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-forest mb-3">Дереккөздер (12-бөлім)</h3>
+          <ul class="space-y-2 text-sm text-forest-ink bg-cream p-4 rounded-xl border border-cream-border">
+            <li>1. Қазақстан Республикасының Конституциясы: <a href="https://adilet.zan.kz/kaz/docs/K2600000000" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/K2600000000</a></li>
+            <li>2. «Дербес деректер және оларды қорғау туралы» ҚР Заңы: <a href="https://adilet.zan.kz/kaz/docs/Z1300000094" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z1300000094</a></li>
+            <li>3. БҰҰ Адам құқықтары жөніндегі кеңесінің A/HRC/RES/54/21 қарары: <a href="https://digitallibrary.un.org/record/4025243/files/A_HRC_RES_54_-21-EN.pdf" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://digitallibrary.un.org/record/4025243/files/A_HRC_RES_54_-21-EN.pdf</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БӨЛІМ 13: ДЕРЕККӨЗДЕР -->
+    <section id="tab-13" class="tab-panel">
+      <div class="card-academic p-6 sm:p-8 shadow-sm">
+        <div class="border-b border-cream-border pb-5 mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-sage">13-бөлім</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Дереккөздер</h2>
+        </div>
+
+        <ol class="space-y-2.5 text-sm text-forest-ink bg-cream p-5 rounded-xl border border-cream-border list-decimal pl-9">
+          <li>Қазақстан Республикасының Конституциясы: <a href="https://adilet.zan.kz/kaz/docs/K2600000000" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/K2600000000</a></li>
+          <li>«Дербес деректер және оларды қорғау туралы» ҚР Заңы: <a href="https://adilet.zan.kz/kaz/docs/Z1300000094" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z1300000094</a></li>
+          <li>«Жедел-іздестіру қызметі туралы» ҚР Заңы: <a href="https://adilet.zan.kz/kaz/docs/Z940004000_" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z940004000_</a></li>
+          <li>«Ұлттық қауіпсіздігі туралы» ҚР Заңы: <a href="https://adilet.zan.kz/kaz/docs/Z1200000527" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/Z1200000527</a></li>
+          <li>ҚР Әкімшілік құқық бұзушылық туралы кодексі, 765-бап: <a href="https://adilet.zan.kz/kaz/docs/K1400000235" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/K1400000235</a></li>
+          <li>ҚР Үкіметінің № 200 қаулысы (01.04.2025): <a href="https://adilet.zan.kz/kaz/docs/P2500000200" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/kaz/docs/P2500000200</a></li>
+          <li>Азаматтық және саяси құқықтар туралы халықаралық пакт: <a href="https://adilet.zan.kz/rus/docs/U030001227_" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://adilet.zan.kz/rus/docs/U030001227_</a></li>
+          <li>Адам құқықтарының жалпыға бірдей декларациясы: <a href="https://www.un.org/en/about-us/universal-declaration-of-human-rights" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://www.un.org/en/about-us/universal-declaration-of-human-rights</a></li>
+          <li>БҰҰ Адам құқықтары жөніндегі кеңесінің A/HRC/RES/48/4 қарары: <a href="https://mandates.un.org/mandate/A/HRC/RES/48/4" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://mandates.un.org/mandate/A/HRC/RES/48/4</a></li>
+          <li>БҰҰ Адам құқықтары жөніндегі кеңесінің A/HRC/RES/54/21 қарары: <a href="https://digitallibrary.un.org/record/4025243/files/A_HRC_RES_54_-21-EN.pdf" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://digitallibrary.un.org/record/4025243/files/A_HRC_RES_54_-21-EN.pdf</a></li>
+          <li>Surveillance — Internet Policy Review: <a href="https://policyreview.info/concepts/surveillance" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://policyreview.info/concepts/surveillance</a></li>
+          <li>Биекенов Н.А. «Мемлекет және құқық теориясы» (2022): <a href="https://lib.kaznuvhi.edu.kz/lib/?e_kls=%D2%9B%D2%B1%D2%9B%D1%8B%D2%9B%D1%82%D1%8B%D2%9B+%D0%BC%D0%B5%D0%BC%D0%BB%D0%B5%D0%BA%D0%B5%D1%82+&e_sort=god_desc&e_viewdb=EK" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://lib.kaznuvhi.edu.kz/lib/</a></li>
+          <li>Қаратаева А.М. «Қазіргі кезеңде мемлекеттің функциялары: өзекті теориялық мәселелері» (2024): <a href="https://vestnik.sta-jsk.kz/index.php/jsk/article/download/42/64/149" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://vestnik.sta-jsk.kz/index.php/jsk/article/download/42/64/149</a></li>
+          <li>ҚР ІІМ мәліметі (28.11.2024): <a href="https://www.gov.kz/memleket/entities/qriim" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://www.gov.kz/memleket/entities/qriim</a></li>
+          <li>Tengrinews.kz материалы (қараша 2026): <a href="https://tengrinews.kz/" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://tengrinews.kz/</a></li>
+          <li>ҚР Цифрлық даму министрлігінің мәліметі (06.05.2024): <a href="https://www.gov.kz/memleket/entities/mdai" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://www.gov.kz/memleket/entities/mdai</a></li>
+          <li>Comparitech &amp; Statista: <a href="https://www.comparitech.com/vpn-privacy/the-worlds-most-surveilled-cities/" target="_blank" rel="noopener noreferrer" class="text-forest underline break-all">https://www.comparitech.com/vpn-privacy/the-worlds-most-surveilled-cities/</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PREV / NEXT CONTROLS -->
+    <div class="mt-8 flex flex-wrap items-center justify-between gap-3 bg-cream-light border border-cream-border rounded-2xl p-4">
+      <button
+        type="button"
+        id="prev-tab-btn"
+        onclick="navigateTab(-1)"
+        class="btn-interactive bg-cream hover:bg-cream-dark text-forest border border-cream-border font-semibold text-sm px-4 py-2.5 rounded-xl flex items-center gap-2 disabled:opacity-40 disabled:pointer-events-none"
+      >
+        <span>←</span>
+        <span id="prev-tab-label">Алдыңғы бөлім</span>
+      </button>
+
+      <button
+        type="button"
+        id="next-tab-btn"
+        onclick="navigateTab(1)"
+        class="btn-interactive bg-forest hover:bg-forest-hover text-cream font-semibold text-sm px-4 py-2.5 rounded-xl flex items-center gap-2 disabled:opacity-40 disabled:pointer-events-none"
+      >
+        <span id="next-tab-label">Келесі бөлім</span>
+        <span>→</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-forest text-cream border-t border-forest-light mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div>
+        <p class="font-serif text-base sm:text-lg font-bold text-cream">
+          «Мемлекеттік цифрлық бақылау: қауіпсіздікті қамтамасыз ету мен жеке өмірге араласудың арасы қай тұста шектеледі?»
+        </p>
+      </div>
+      <div class="flex items-center gap-2.5 shrink-0">
+        <button type="button" onclick="switchTab(1)" class="btn-interactive bg-cream/10 hover:bg-cream/20 text-cream text-xs font-semibold px-3.5 py-2 rounded-xl border border-cream/20">
+          Кіріспеге өту
+        </button>
+        <button type="button" onclick="switchTab(13)" class="btn-interactive bg-cream text-forest hover:bg-cream-dark text-xs font-semibold px-3.5 py-2 rounded-xl">
+          Дереккөздер бөліміне өту →
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TERM POPOVER -->
+  <div id="term-popover" class="hidden fixed z-50 max-w-xs sm:max-w-sm bg-forest text-cream p-4 rounded-2xl shadow-xl border border-cream/25">
+    <div class="flex items-start justify-between gap-2 mb-1.5">
+      <span id="popover-title" class="font-serif font-bold text-base text-cream">Термин</span>
+      <button type="button" onclick="closeTermPopover()" class="text-cream/70 hover:text-cream text-sm font-bold px-1">✕</button>
+    </div>
+    <p id="popover-desc" class="text-xs sm:text-sm text-cream/90 leading-relaxed"></p>
+  </div>
+
+  <!-- GLOSSARY MODAL -->
+  <div id="glossary-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" onclick="if(event.target === this) closeGlossaryModal()">
+    <div class="bg-cream-light border border-cream-border rounded-2xl max-w-2xl w-full max-h-[82vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="bg-forest text-cream px-6 py-4 flex items-center justify-between">
+        <h3 class="font-serif text-xl font-bold">Негізгі терминдер сөздігі</h3>
+        <button type="button" onclick="closeGlossaryModal()" class="text-cream/80 hover:text-cream text-lg font-bold px-2">✕</button>
+      </div>
+      <div id="glossary-modal-list" class="p-6 overflow-y-auto space-y-3 text-sm"></div>
+    </div>
+  </div>
+
+  <script>
+    const SECTIONS = [
+      { id: 1, label: '1) Кіріспе' },
+      { id: 2, label: '2) Негізгі ұғым' },
+      { id: 3, label: '3) Пайда болу тарихы' },
+      { id: 4, label: '4) Мақсаты мен міндеттері' },
+      { id: 5, label: '5) Бақылау түрлері' },
+      { id: 6, label: '6) Мемлекет және қауіпсіздік' },
+      { id: 7, label: '7) Жеке өмір құқығы' },
+      { id: 8, label: '8) Құқықтық шектеулер' },
+      { id: 9, label: '9) Теориялық негіздер' },
+      { id: 10, label: '10) Артықшылықтары мен тәуекелдері' },
+      { id: 11, label: '11) Халықаралық және қазақстандық тәжірибе' },
+      { id: 12, label: '12) Қорытынды және ұсыныстар' },
+      { id: 13, label: '13) Дереккөздер' }
+    ];
+
+    let activeTabId = 1;
+
+    const TERMS_DICT = {
+      'цифрлық бақылау': {
+        title: 'Мемлекеттік цифрлық бақылау',
+        desc: 'Мемлекеттің қоғамдық және ұлттық қауіпсіздікті қамтамасыз ету, құқық бұзушылықтардың алдын алу мақсатында цифрлық технологиялар арқылы адамдар туралы ақпаратты жинау, сақтау және талдау қызметі.'
+      },
+      'биометриялық деректер': {
+        title: 'Биометриялық деректер',
+        desc: 'Саусақ ізі, бет бейнесі және көздің нұрлы қабығы сияқты адамның жеке физиологиялық және биологиялық ерекшеліктерін сипаттайтын, оның жеке басын анықтауға мүмкіндік беретін дербес деректер.'
+      },
+      'бетті тану': {
+        title: 'Бетті тану технологиясы',
+        desc: 'Арнайы бағдарламалар адамның бет-әлпетінің ерекшеліктерін талдап, оны деректер базасындағы ақпаратпен салыстыру арқылы жеке басын сәйкестендіреді.'
+      },
+      'мөлшерлестік': {
+        title: 'Мөлшерлестік (Пропорционалдылық)',
+        desc: 'Бақылау мақсатына жету үшін қажетті көлемде ғана жүргізілуі және азаматтардың жеке өміріне шамадан тыс араласуға жол бермеу талабы.'
+      },
+      'паноптикон': {
+        title: 'Паноптикон (Бентам, Фуко)',
+        desc: 'Бақылаушы көрінбейді, ал бақыланатын адам кез келген сәтте қаралып жатқанын болжап, өзін-өзі реттейтін бақылау үлгісі.'
+      },
+      'датавейланс': {
+        title: 'Датавейланс (Dataveillance)',
+        desc: 'Адамды тікелей бақылаудың орнына оның цифрлық деректерін (төлем, байланыс, орын) жүйелі түрде жинау және талдау.'
+      },
+      'синоптикон': {
+        title: 'Синоптикон (Матисен)',
+        desc: 'Көпшілік аз санды адамдарды (мысалы, бұқаралық ақпарат құралдары арқылы) бақылайтын үдеріс.'
+      },
+      'жеке өмір құқығы': {
+        title: 'Жеке өмірге қол сұғылмау құқығы',
+        desc: 'Адамның жеке және отбасылық өміріне, жеке мәліметтеріне, хат-хабарларына және телефон сөйлесулеріне заңсыз немесе негізсіз араласудан қорғалу құқығы.'
+      },
+      'заңдылық': {
+        title: 'Заңдылық',
+        desc: 'Мемлекеттік органдар цифрлық бақылауды тек заңда белгіленген негіздер мен тәртіпке сәйкес жүргізуі керек.'
+      },
+      'нақты мақсат': {
+        title: 'Нақты мақсат',
+        desc: 'Азаматтардың деректері алдын ала белгіленген заңды мақсат үшін ғана жиналып, пайдаланылуы тиіс.'
+      },
+      'құқықтық мемлекет': {
+        title: 'Құқықтық мемлекет',
+        desc: 'Мемлекеттік органдардың қызметі заңға негізделетін және адам құқықтары қорғалатын мемлекет.'
+      },
+      'жасанды интеллект': {
+        title: 'Жасанды интеллект',
+        desc: 'Үлкен көлемдегі ақпаратты жылдам өңдеп, адамдардың әрекеттеріндегі белгілі бір заңдылықтарды анықтай алатын бағдарламалық жүйелер.'
+      },
+      'геолокация': {
+        title: 'Геолокация',
+        desc: 'Құрылғының немесе объектінің географиялық орналасуын анықтау деректері.'
+      },
+      'big data': {
+        title: 'Үлкен деректер (Big Data)',
+        desc: 'Әртүрлі көздерден жиналатын аса үлкен көлемдегі цифрлық ақпарат.'
+      }
+    };
+
+    const CAMERA_STATS = [
+      { city: 'Чунцин, Қытай', rate: 168.03, year: '2019 ж., SCMP' },
+      { city: 'Атланта, АҚШ', rate: 124.14, year: '2024 ж., Comparitech' },
+      { city: 'Лондон, Ұлыбритания', rate: 68.40, year: '2019 ж., Statista' },
+      { city: 'Вашингтон, АҚШ', rate: 55.54, year: '2024 ж., Comparitech' },
+      { city: 'Мәскеу, Ресей', rate: 11.70, year: '2019 ж., Verdict' },
+      { city: 'Берлин, Германия', rate: 11.18, year: '2019 ж., Verdict' },
+      { city: 'Нью-Йорк, АҚШ', rate: 8.99, year: '2024 ж., Comparitech' }
+    ];
+
+    function renderTabsNav() {
+      const nav = document.getElementById('tabs-nav');
+      nav.innerHTML = SECTIONS.map(sec => `
+        <button
+          type="button"
+          onclick="switchTab(${sec.id})"
+          data-tab-btn="${sec.id}"
+          class="btn-interactive whitespace-nowrap text-xs sm:text-sm px-3.5 py-2 rounded-xl transition ${
+            sec.id === activeTabId
+              ? 'bg-cream text-forest font-bold shadow-xs'
+              : 'font-medium text-cream/85 hover:text-cream hover:bg-cream/10'
+          }"
+        >
+          ${sec.label}
+        </button>
+      `).join('');
+    }
+
+    function switchTab(id) {
+      if (id < 1 || id > SECTIONS.length) return;
+      activeTabId = id;
+
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      const target = document.getElementById(`tab-${id}`);
+      if (target) target.classList.add('active');
+
+      document.querySelectorAll('[data-tab-btn]').forEach(btn => {
+        const btnId = Number(btn.getAttribute('data-tab-btn'));
+        btn.className = btnId === id
+          ? 'btn-interactive whitespace-nowrap text-xs sm:text-sm px-3.5 py-2 rounded-xl transition bg-cream text-forest font-bold shadow-xs'
+          : 'btn-interactive whitespace-nowrap text-xs sm:text-sm font-medium px-3.5 py-2 rounded-xl transition text-cream/85 hover:text-cream hover:bg-cream/10';
+      });
+
+      document.getElementById('current-section-indicator').textContent = `${id} / ${SECTIONS.length} бөлім`;
+      document.getElementById('prev-tab-btn').disabled = id === 1;
+      document.getElementById('next-tab-btn').disabled = id === SECTIONS.length;
+      document.getElementById('prev-tab-label').textContent = id > 1 ? SECTIONS[id - 2].label : 'Алдыңғы бөлім';
+      document.getElementById('next-tab-label').textContent = id < SECTIONS.length ? SECTIONS[id].label : 'Келесі бөлім';
+
+      closeTermPopover();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function navigateTab(delta) {
+      switchTab(activeTabId + delta);
+    }
+
+    function toggleIntroItem(btn) {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      const body = btn.nextElementSibling;
+      const chevron = btn.querySelector('.intro-chevron');
+      if (expanded) {
+        body.classList.add('hidden');
+        chevron.classList.remove('rotate-180');
+      } else {
+        body.classList.remove('hidden');
+        chevron.classList.add('rotate-180');
+      }
+    }
+
+    const popover = document.getElementById('term-popover');
+    let activeTermBtn = null;
+
+    function showTermPopover(triggerEl) {
+      const key = triggerEl.getAttribute('data-term');
+      const item = TERMS_DICT[key];
+      if (!item) return;
+
+      document.getElementById('popover-title').textContent = item.title;
+      document.getElementById('popover-desc').textContent = item.desc;
+      popover.classList.remove('hidden');
+
+      const rect = triggerEl.getBoundingClientRect();
+      const popRect = popover.getBoundingClientRect();
+      let top = rect.bottom + 8;
+      let left = rect.left;
+
+      if (top + popRect.height > window.innerHeight - 12) top = rect.top - popRect.height - 8;
+      if (left + popRect.width > window.innerWidth - 16) left = window.innerWidth - popRect.width - 16;
+      if (left < 12) left = 12;
+      if (top < 12) top = 12;
+
+      popover.style.top = `${top}px`;
+      popover.style.left = `${left}px`;
+      activeTermBtn = triggerEl;
+    }
+
+    function closeTermPopover() {
+      popover.classList.add('hidden');
+      activeTermBtn = null;
+    }
+
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('.term-trigger');
+      if (trigger) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (activeTermBtn === trigger && !popover.classList.contains('hidden')) {
+          closeTermPopover();
+        } else {
+          showTermPopover(trigger);
+        }
+        return;
+      }
+      if (!e.target.closest('#term-popover')) {
+        closeTermPopover();
+      }
+    });
+
+    function openGlossaryModal() {
+      const list = document.getElementById('glossary-modal-list');
+      list.innerHTML = Object.values(TERMS_DICT).map(t => `
+        <div class="bg-cream p-4 rounded-xl border border-cream-border">
+          <div class="font-bold text-forest text-base mb-1">${t.title}</div>
+          <p class="text-forest-ink leading-relaxed">${t.desc}</p>
+        </div>
+      `).join('');
+      document.getElementById('glossary-modal').classList.remove('hidden');
+    }
+
+    function closeGlossaryModal() {
+      document.getElementById('glossary-modal').classList.add('hidden');
+    }
+
+    const searchInput = document.getElementById('global-search-input');
+    searchInput.addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      const bar = document.getElementById('search-results-bar');
+      const list = document.getElementById('search-results-list');
+      const countEl = document.getElementById('search-count');
+
+      if (q.length < 2) {
+        bar.classList.add('hidden');
+        return;
+      }
+
+      const matches = [];
+      SECTIONS.forEach(sec => {
+        const panel = document.getElementById(`tab-${sec.id}`);
+        const text = panel.innerText;
+        const idx = text.toLowerCase().indexOf(q);
+        if (idx !== -1) {
+          const start = Math.max(0, idx - 45);
+          const end = Math.min(text.length, idx + q.length + 75);
+          const snippet = (start > 0 ? '...' : '') + text.slice(start, end).replace(/\s+/g, ' ') + (end < text.length ? '...' : '');
+          matches.push({ id: sec.id, label: sec.label, snippet });
+        }
+      });
+
+      countEl.textContent = matches.length;
+      bar.classList.remove('hidden');
+
+      list.innerHTML = matches.length === 0
+        ? `<div class="text-sm text-forest-muted col-span-full">«${e.target.value}» сұрауы бойынша сәйкестік табылмады.</div>`
+        : matches.map(m => `
+            <button type="button" onclick="switchTab(${m.id}); clearSearch();" class="text-left bg-cream-light hover:bg-cream border border-cream-border rounded-xl p-3 transition">
+              <div class="text-xs font-bold text-forest">${m.label}</div>
+              <div class="text-xs text-forest-ink mt-1">${m.snippet}</div>
+            </button>
+          `).join('');
+    });
+
+    function clearSearch() {
+      searchInput.value = '';
+      document.getElementById('search-results-bar').classList.add('hidden');
+    }
+
+    function renderCameraDensityChart() {
+      const container = document.getElementById('camera-density-chart');
+      const maxVal = 175;
+      container.innerHTML = CAMERA_STATS.map(item => {
+        const pct = Math.min(100, (item.rate / maxVal) * 100);
+        return `
+          <div class="bg-cream-light border border-cream-border rounded-xl p-3.5">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-sm mb-1.5">
+              <div class="font-bold text-forest">${item.city} <span class="text-xs font-normal text-forest-muted">(${item.year})</span></div>
+              <div class="font-serif font-bold text-base text-forest">${item.rate.toFixed(2)}</div>
+            </div>
+            <div class="w-full h-3 bg-cream-dark rounded-full overflow-hidden">
+              <div class="h-full bg-forest rounded-full" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderTabsNav();
+      switchTab(1);
+      renderCameraDensityChart();
+    });
+  </script>
+</body>
+</html>
